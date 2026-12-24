@@ -32,7 +32,7 @@ export function Projects(){
     return (
         <div className="sectionProject">
             <div className="tabs">
-                {t.projects.projects.map((item, idx) => (
+                {t.projects.projects.map((item: any, idx: number) => (
                     <Tab title={item.title} sel={idx==selected} onClick={()=>setSelected(idx)}/>
                 ))}
             </div>
