@@ -1,0 +1,100 @@
+nav {
+  display: flex;
+  padding-left: 4px;
+  padding-right: 4px;
+}
+
+.navContainer ul {
+  display: flex;
+  flex-direction: column; /* o row si quieres menú horizontal */
+  flex: 1;
+  padding: 0;
+  margin: 0;
+}
+
+.navContainer li {
+  display: flex;
+  flex: 1;
+  list-style: none;
+}
+
+.navContainer li button {
+  display: flex;
+  align-items: center; /* centra el texto verticalmente dentro del <a> */
+  flex: 1;
+  text-decoration: none;
+  padding: 8px 12px;
+  color: #000000;
+  background: inherit;
+  border: none;
+}
+.navContainer li button:hover{
+  background-color: #c4c1be;;
+}
+
+.taskBar{
+  position: absolute;
+  height: 30px;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  border-top: 2px solid #eeeeee;
+  display: flex;
+  justify-items: flex-start;
+  background: #c7c3bf;
+  z-index: 6;
+}
+.start {
+  color: #000;
+  background-color: inherit;
+  border: inherit;
+  border-right: 2px solid #000000;
+  font-weight: bold;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+.lang {
+  position: absolute;
+  color: #000;
+  top:0;
+  bottom: 0;
+  right: 0;
+  background-color: inherit;
+  border: 0 solid #000;
+  font-weight: bold;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+.navContainer{
+  z-index: 6;
+  min-width: 360px;
+  user-select: none;
+  position: absolute;
+  bottom: 32px;
+  background-color: #e0ddda;
+  border: 1px solid #000;
+}
+@media (min-width: 640px) {
+  .navContainer{
+    max-width: 640px;
+  }
+}
+.navTitle{
+  text-align: left;
+  padding-left: 8px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  margin-top: 4px;
+  color: #ffffff;
+  background: linear-gradient(90deg, #23015a, #8fd2ff);
+}
+.start.opened{
+  border-right-color: #eeeeee;
+  border-top: 2px solid #000000;
+}
+.icon{
+  padding-right: 8px;
+}
+.textBlack{
+  color:#000;
+}

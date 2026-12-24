@@ -1,0 +1,63 @@
+{
+    "taskbar":{
+        "start": "Inicio"
+    },
+    "nav": {
+        "about_me": "Acerca de mi",
+        "skills": "Habilidades",
+        "projects": "Proyectos",
+        "education": "Educación",
+        "contact": "Contacto"
+    },
+    "about": {
+        "computer_engineer": "Ingeniero en Computación",
+        "speech": "Soy egresado de Ingeniería en Computación enfocado en el desarrollo de software. Me gusta construir aplicaciones completas —desde la interfaz hasta la API y la base de datos— y automatizar procesos para hacerlos más claros y eficientes.\n\nEn mis proyectos personales y mi servicio social he trabajado con React Native, Python (Flask), MySQL y Google Apps Script, siempre priorizando una buena estructura y documentación. Actualmente busco mi primera oportunidad formal como desarrollador de software para seguir aprendiendo en un entorno de equipo."
+    },
+    "skills": {
+        "intro": "Selecciona una habilidad para ver más detalles.",
+        "languages": "Idiomas",
+        "data_and_automation": "Datos y Automatizacion",
+        "databases": "Bases de Datos",
+        "infrastructure_and_networking": "Redes e Infrastructura",
+        "software_development": "Desarrollo de Software",
+        "sections": {
+            "languages": {
+                "spanish": "Español: Nativo",
+                "english": "Inglés: Intermedio (B2)"
+            },
+            "software_development": {
+                "typescript": "TypeScript: Competente",
+                "react": "React: Intermedio",
+                "react_native": "React Native: Intermedio",
+                "html_css": "HTML / CSS: Intermedio",
+                "rest_apis": "APIs REST: Competente",
+                "python": "Python: Competente",
+                "python_flask": "Python / Flask: Intermedio",
+                "git": "Git / GitHub: Basico"
+            },
+            "databases": {
+                "mysql": "MySQL: Intermedio",
+                "sqlite": "SQLite: Intermedio"
+            },
+            "data_and_automation": {
+                "excel": "Excel: Intermedio",
+                "google_sheets": "Google Sheets: Intermedio",
+                "apps_script": "Google Apps Script: Intermedio"
+            },
+            "infrastructure_and_networking": {
+                "dns": "DNS: Intermedio"
+            }
+        }
+    },
+    "projects": {
+        "projects":[
+            {
+                "title": "Wear My Clothes",
+                "type": "Proyecto de Graduacion",
+                "problem": "Registra tus prendas y organizalas en tu armario, la inteligencia artificial se encargará de identificar las prendas que estas guardando en tus armarios, elige tu vestuario y la app te dirá en donde encontrar tus prendas.",
+                "tools": ["React Native", "Python / Flask", "TypeScript", "Renderer", "MySQL"]
+            }
+        ],
+        "implemented_tools": "Herramientas utilizadas"
+    }
+}

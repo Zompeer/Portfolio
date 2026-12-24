@@ -1,0 +1,46 @@
+.skillContainer{
+    background-color: #fff;
+    margin: 4px;
+    border: 2px solid #111;
+    
+    display: grid;
+    padding-bottom: 32px;
+    grid-template-columns: 1fr 2fr;
+}
+.descContent > h1{
+    font-size: 2rem;
+    padding: 16px 16px;
+    border-bottom: 4px solid #64a4cf;
+}
+.descContent > p {
+    text-align: left;
+    padding: 16px;
+}
+.skillsContainer{
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    grid-template-rows: 120px;
+}
+.iconBtn{
+    min-height: 120px;
+    background: inherit;
+    border: none;
+    user-select: none;
+}
+.iconBtn.selected {
+    background: #ddd
+}
+.skillList > div{
+    text-align: left;
+}
+.skillList{
+    padding-left: 16px;
+}
+.textBlack.Bold{
+    font-weight: bold;
+    margin-right: 8px;
+}
+.skillRow{
+    display: flex;
+}

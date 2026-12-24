@@ -1,0 +1,26 @@
+.windowTitle {
+    background: linear-gradient(90deg, #23015a, #8fd2ff);
+    color: #ffffff;
+    text-align: left;
+    user-select: none;
+    cursor: pointer;
+    padding: 4px;
+    padding-left: 16px;
+}
+.window {
+    position: absolute;
+    padding: 2px;
+    background-color: #e0ddda;
+    max-width: 70vw;
+    min-width: 50vw;
+    border: 1px solid #000;
+}
+@media (min-width: 1024px) {
+  .window{
+    max-width: 1024px;
+  }
+}
+.closeBtn{
+    position: absolute;
+    right: 4px;
+}

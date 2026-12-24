@@ -1,0 +1,57 @@
+{
+    "taskbar":{
+        "start": "Start"
+    },
+    "nav": {
+        "about_me": "About Me",
+        "skills": "Skills",
+        "projects": "Projects",
+        "education": "Education",
+        "contact": "Contact"
+    },
+    "about": {
+        "computer_engineer": "Computer Engineer",
+        "speech": "I am a Computer Engineering graduate focused on software development. I enjoy building end-to-end applications—from the UI to the API and database—and automating workflows to make them clearer and more efficient.\n\nThrough personal projects and my servicio social, I have worked with React Native, Python (Flask), MySQL, and Google Apps Script, always prioritizing clean structure and documentation. I am currently looking for my first full-time role as a software developer where I can keep learning in a team environment."
+    },
+    "skills": {
+        "intro": "Select a skill for details.",
+        "languages": "Languages",
+        "data_and_automation": "Data and Automation",
+        "databases": "Databases",
+        "infrastructure_and_networking": "Infrastructure and Networking",
+        "software_development": "Software Development",
+        "sections": {
+            "languages": {
+                "spanish": "Spanish: Native",
+                "english": "English: Upper-Intermediate (B2)"
+            },
+            "software_development": {
+                "typescript": "TypeScript: Proficient",
+                "react": "React: Intermediate",
+                "react_native": "React Native: Intermediate",
+                "html_css": "HTML / CSS: Intermediate",
+                "rest_apis": "REST APIs: Proficient",
+                "python": "Python: Proficient",
+                "python_flask": "Python / Flask: Intermediate",
+                "git": "Git / GitHub: Basic"
+            },
+            "databases": {
+                "mysql": "MySQL: Intermediate",
+                "sqlite": "SQLite: Intermediate"
+            },
+            "data_and_automation": {
+                "excel": "Excel: Intermediate",
+                "google_sheets": "Google Sheets: Intermediate",
+                "apps_script": "Google Apps Script: Intermediate"
+            },
+            "infrastructure_and_networking": {
+                "dns": "DNS: Intermediate"
+            }
+        }
+    },
+    "projects": [
+        {
+            "title": "Wear My Clothes"
+        }
+    ]
+}
