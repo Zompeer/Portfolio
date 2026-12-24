@@ -66,11 +66,11 @@ const SDSection = ()=>{
 }
 
 export function Skills({}){
-    const { t, lang, toggleLang } = useLanguage();
+    const { t } = useLanguage();
 
     const [ descTitle, setTitle ] = useState("");
     const [ selectedSkill, setSelectedSkill ] = useState(0);
-    const [ desc, setDesc ] = useState([
+    const [ desc ] = useState([
         <LangSection />,
         <AnalyzeSection/>, 
         <DBSection/>,

@@ -5,7 +5,7 @@ import { useState } from 'react'
 type Posicion = { x: number; y: number };
 
 export function About(){
-    const { t, lang, toggleLang } = useLanguage();
+    const { t } = useLanguage();
     
     return (
         <div>
