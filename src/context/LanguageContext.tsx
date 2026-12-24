@@ -4,11 +4,11 @@ import en from "../data/en.json";
 
 const dictionaries = { es, en };
 export type Lang = keyof typeof dictionaries;
-type Dictionary = typeof es;
+//type Dictionary = typeof es;
 
 interface LanguageContextValue {
   lang: Lang;
-  t: Dictionary;
+  t: any;
   toggleLang: () => void;
   setLang: (lang: Lang) => void;
 }

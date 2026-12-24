@@ -1,10 +1,9 @@
 import "./Skills.css";
 import { useLanguage } from "../../context/LanguageContext";
-import { useState, useEffect } from 'react';
-import { FaLanguage, FaMicrosoft, FaDatabase, FaNetworkWired, FaCogs } from "react-icons/fa";
+import { useState } from 'react';
+import { FaLanguage, FaDatabase, FaNetworkWired, FaCogs } from "react-icons/fa";
 import { TbDeviceAnalytics } from "react-icons/tb";
 
-type Posicion = { x: number; y: number };
 type SkillProps = {
     icon: React.ReactNode;
     title: string;

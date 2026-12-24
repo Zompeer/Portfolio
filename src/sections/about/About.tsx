@@ -1,8 +1,6 @@
 import "./About.css";
 import { useLanguage } from "../../context/LanguageContext";
-import { useState } from 'react'
 
-type Posicion = { x: number; y: number };
 
 export function About(){
     const { t } = useLanguage();
